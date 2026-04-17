@@ -1,0 +1,15 @@
+# dependencies
+node_modules/
+**/node_modules/
+
+# build artifacts
+dist/
+build/
+.next/
+out/
+
+# env
+.env*
+
+# local tooling logs
+.copilot_git_setup.log
