@@ -1,0 +1,34 @@
+{
+  "buildOptions": {
+    "outDir": "./dist"
+  },
+  "include": ["src/**/*"], // Hanya compile file di src/
+  "exclude": ["node_modules", "dist"], // Ignore folder
+  "compilerOptions": {
+    /* Basic Options */
+    "target": "ES2022", // Lebih modern dari ES6 (optional: bisa tetap ES6)
+    "module": "Node16", // Konfigurasi modern Node.js (TS6+)
+    "outDir": "./dist", // Output directory
+    "rootDir": "./src", // Eksplisit menentukan sumber kode
+    "removeComments": true, // Hapus komentar di output
+
+    /* Strict Type-Checking */
+    "strict": true, // Mengaktifkan semua strict type checks
+    "noImplicitAny": true, // Error jika ada implicit 'any'
+    "strictNullChecks": true, // Null/undefined safety
+    "strictFunctionTypes": true, // Strict checking untuk function types
+    "alwaysStrict": true, // Parse dalam mode strict
+
+    /* Module Resolution */
+    "moduleResolution": "node16", // Pengganti `node`/`node10` yang deprecated
+    "esModuleInterop": true, // Interop yang lebih baik dengan ES Modules
+    "types": ["node"], // Muat global type Node.js seperti `process`
+    "forceConsistentCasingInFileNames": true, // Case sensitivity check
+
+    /* Lainnya */
+    "skipLibCheck": true, // Percepat kompilasi (abaikan type checking di library)
+    "noUnusedLocals": true, // Error jika ada variabel tidak terpakai (new!)
+    "noUnusedParameters": true, // Error jika ada parameter tidak terpakai (new!)
+    "noFallthroughCasesInSwitch": true // Error jika ada switch case tanpa 'break' (new!)
+  }
+}
